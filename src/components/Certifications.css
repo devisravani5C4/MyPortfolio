@@ -1,0 +1,107 @@
+/* Certifications.css */
+
+.certifications-section {
+    min-height: 100vh;
+    width: 100%;
+    padding: 80px 8%;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    color: white;
+}
+
+.certifications-heading {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 50px;
+    color: #38bdf8;
+    letter-spacing: 1px;
+}
+
+/* Cards Grid */
+.certifications-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+/* Card Styling */
+.certification-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 30px;
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    transition: 0.4s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.certification-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 30px rgba(56, 189, 248, 0.3);
+}
+
+/* Platform Title */
+.certification-card h2 {
+    font-size: 1.7rem;
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+/* Certificate Tags */
+.certificate-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.certificate-item {
+    background: rgba(56, 189, 248, 0.15);
+    color: #e0f2fe;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    transition: 0.3s ease;
+}
+
+.platform-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.logo-box {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8fafc;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.platform-logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    background: white;
+    border-radius: 10px;
+
+}
+
+.platform-header h2 {
+    font-size: 24px;
+    color: #f6f7f9;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .certifications-heading {
+        font-size: 2.3rem;
+    }
+
+    .certification-card {
+        padding: 22px;
+    }
+}

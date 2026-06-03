@@ -1,0 +1,78 @@
+/* Internships.css */
+
+.internships-section {
+  min-height: 100vh;
+  width: 100%;
+  padding: 80px 8%;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+}
+
+.internships-heading {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 50px;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+/* Cards Container */
+.internships-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+/* Individual Card */
+.internship-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+  transition: 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.internship-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 30px rgba(56, 189, 248, 0.3);
+}
+
+/* Title */
+.internship-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+/* Company */
+.internship-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+/* Skills */
+.internship-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #e2e8f0;
+}
+
+/* Description */
+.description {
+  margin-top: 15px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .internships-heading {
+    font-size: 2.3rem;
+  }
+
+  .internship-card {
+    padding: 22px;
+  }
+}

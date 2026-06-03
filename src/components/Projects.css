@@ -1,0 +1,86 @@
+/* Projects.css */
+
+.projects-section {
+  min-height: 100vh;
+  width: 100%;
+  padding: 80px 8%;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+}
+
+.projects-heading {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 50px;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+/* Container */
+.projects-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Card */
+.project-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+  transition: 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 30px rgba(56, 189, 248, 0.3);
+}
+
+/* Project Title */
+.project-card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #38bdf8;
+}
+
+/* Technologies */
+.tech-stack {
+  margin-bottom: 15px;
+}
+
+.tech-stack span {
+  display: inline-block;
+  margin: 5px 8px 5px 0;
+  padding: 8px 14px;
+  background: rgba(56, 189, 248, 0.2);
+  color: #38bdf8;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+/* Description */
+.project-description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #e2e8f0;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+
+  .projects-heading {
+    font-size: 2.3rem;
+  }
+
+  .project-card {
+    padding: 22px;
+  }
+
+  .project-card h2 {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,78 @@
+.contact-section {
+  min-height: 100vh;
+  padding: 100px 10%;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-heading {
+  text-align: center;
+  font-size: 3rem;
+  color: #38bdf8;
+  margin-bottom: 60px;
+  letter-spacing: 2px;
+}
+
+.contact-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contact-line {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+
+  font-size: 1.4rem;
+  padding: 25px 0;
+
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.contact-line span {
+  min-width: 150px;
+
+  color: #38bdf8;
+
+  font-size: 1.5rem;
+  font-weight: 600;
+
+  font-family: "Georgia", serif;
+  letter-spacing: 1px;
+}
+
+.contact-line a {
+  color: #f8fafc;
+  text-decoration: none;
+
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+  transition: 0.3s ease;
+}
+
+.contact-line a:hover {
+  color: #38bdf8;
+  padding-left: 10px;
+}
+
+@media (max-width: 768px) {
+
+  .contact-heading {
+    font-size: 2.3rem;
+  }
+
+  .contact-line {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 1rem;
+  }
+
+  .contact-line span {
+    min-width: auto;
+    font-size: 1.2rem;
+  }
+}
